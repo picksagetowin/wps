@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <main class="contact">
+        <div class="container">
+            <div class="left">
+                <h1>Contact</h1>
+            </div>
+            <div class="right">
+                <form action="/contact" method="post">
+                    <div class="person">
+                        <label for="sender">발신자</label>
+                        <input type="text" id="sender" placeholder="이름을 입력하세요">
+                    </div>
+                    <div class="inquiry">
+                        <label for="detail">내용</label>
+                        <textarea id="detail" placeholder="내용을 입력해주세요"></textarea>
+                    </div>
+                    <button type="submit">send</button>
+                </form>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
